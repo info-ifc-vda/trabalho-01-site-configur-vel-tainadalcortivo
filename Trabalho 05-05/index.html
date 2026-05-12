@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Trocchi&display=swap" rel="stylesheet">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link rel="stylesheet" href="estilo.css" />
+  <title>Trabalho</title>
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg  navegacao cornav">
+      <div class="container-fluid">
+        <a class="navbar-brand nome cornav" href="#">Rebecca Kuang</a>
+        <div class="collapse navbar-collapse d-flex justify-content-center" id="navbarNavAltMarkup">
+          <div class="navbar-nav">
+            <a class="nav-link cornav" aria-current="page" href="#">Sobre</a>
+            <a class="nav-link cornav" href="#">Obras</a>
+            <a class="nav-link cornav" href="#">Curiosidades</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="row w-75 py-5 m-auto align-items-center">
+    <div class="col-md-5">
+      <img src="img/reca kuand 1.webp" alt="" class="img1 img-fluid" />
+    </div>
+    <div class="col-md-7 fundoescuro" id="secao1">
+      <h3>Sobre a Autora</h3>
+      Rebecca F. Kuang é uma escritora chinesa-americana nascida em 1996, em
+      Guangzhou. Ela ficou famosa por escrever livros de fantasia com temas
+      históricos, políticos e culturais, inspirados principalmente na história
+      da China. Suas obras mais conhecidas são A Guerra da Papoula e Babel,
+      que abordam assuntos como guerra, colonialismo, poder e linguagem. Além
+      de autora, Rebecca estudou em universidades renomadas, como University
+      of Oxford, e começou sua carreira literária ainda muito jovem.
+
+
+
+      <button class="botao btn" id="botao" onclick="trocarCor()">
+        Claro
+      </button>
+    </div>
+
+    <div class="linha"></div>
+
+    <h2 class="frase">
+      “Traduzir significa violentar o original, deformá-lo e distorcê-lo para olhos estrangeiros e não intencionais.
+      Então, onde isso nos deixa? Como podemos concluir, senão reconhecendo que um ato de tradução é, necessariamente,
+      sempre um ato de traição?”
+      ― RF Kuang, Babel
+    </h2>
+
+    <div class="linha2"></div>
+
+    <div class="text-center obras">
+      <h3>Obras</h3>
+    </div>
+
+    <div class="col-md-9 p-4 mt-6 mx-auto fw-bold text-center livro" id="secao2">
+      <img class="setaesquerda" onclick="trocarImagemContraria()" src="img/seta esquerda.png" alt="">
+      <img class="carrosel " id="imagem1" src="img/katabasis.jpg" />
+
+      <img class="setadireita" onclick="trocarImagem()" src="img/seta direita.png" alt="">
+    </div>
+  </div>
+
+   <div class="text-center  titulocuriosidades">
+      <h3>Curiosidades</h3>
+    </div>
+
+  <div class="row" id="secao3">
+    <div class="col-md-3 curiosidades curiosidade1">
+      <h3>Publicou Muito Jovem</h3>
+
+      <p id="texto1"> Rebecca F. Kuang publicou seu primeiro livro,
+        A Guerra da Papoula, com pouco mais de 20 anos.
+        A obra rapidamente chamou atenção pela forma intensa
+        como mistura fantasia, guerra e elementos históricos
+        inspirados na China. O sucesso do livro ajudou a
+        transformar a autora em um dos grandes nomes da
+        fantasia contemporânea.</p>
+      <button class="botaotexto1" onclick="aumentarFonteTexto1()">A+ </button>
+      <button class="botaotexto1" onclick="diminuirFonteTexto1()">A- </button>
+    </div>
+
+
+
+    <div class="col-md-3 curiosidades curiosidade2">
+      <h3>Carreira Acadêmica</h3>
+
+      <p id="texto2"> Rebecca F. Kuang também ficou conhecida por sua forte
+        trajetória acadêmica. A autora estudou em universidades
+        renomadas, como Oxford, Cambridge e Yale. Muitos temas
+        presentes em seus livros, como tradução, linguagem,
+        colonialismo e conhecimento, foram inspirados diretamente
+        por seus estudos e pela vida universitária.</p>
+      <button class="botaotexto2" onclick="aumentarFonteTexto2()">A+ </button>
+      <button class="botaotexto2" onclick="diminuirFonteTexto2()">A- </button>
+    </div>
+
+    <div class="col-md-3 curiosidades curiosidade3">
+      <h3>Fantasia e História</h3>
+
+      <p id="texto3"> Rebecca F. Kuang costuma misturar fantasia com elementos
+        históricos reais em suas obras. Muitos conflitos presentes
+        em seus livros foram inspirados na história da China e em
+        guerras do século XX. Isso faz com que suas histórias tenham
+        um tom mais intenso, político e diferente da fantasia
+        tradicional. Suas obras também abordam temas sociais
+        e culturais.</p>
+      <button class="botaotexto3" onclick="aumentarFonteTexto3()">A+ </button>
+      <button class="botaotexto3" onclick="diminuirFonteTexto3()">A- </button>
+    </div>
+
+
+  </div>
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
